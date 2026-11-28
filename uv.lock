@@ -4,7 +4,7 @@ requires-python = "==3.12.*"
 
 [[package]]
 name = "ai-edge-litert"
-version = "2.3.0"
+version = "2.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "backports-strenum" },
@@ -16,10 +16,11 @@ dependencies = [
     { name = "typing-extensions" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6f/12/86fe17e7069ae792c6e21c523151b34fc03b29a886340e760feaf40237dc/ai_edge_litert-2.3.0-cp312-cp312-macosx_12_0_arm64.whl", hash = "sha256:2cd92f02fc9616755670027c5b020bfee5c72ae50cf5d33e92465a863b705a8b", size = 12825324, upload-time = "2026-10-06T23:09:56.476Z" },
-    { url = "https://files.pythonhosted.org/packages/77/89/2bdb0260c4182358c0948316109a3850c37aa15b87665f4b12fb51ea706c/ai_edge_litert-2.3.0-cp312-cp312-manylinux_2_27_aarch64.whl", hash = "sha256:9891611b23a87cc2ace60e4b5ee9a2ee6f0fb7f395f009470961ae6e6310e1b8", size = 14380093, upload-time = "2026-10-06T22:53:23.168Z" },
-    { url = "https://files.pythonhosted.org/packages/94/db/defacfb96eb7ddf6145dc6bc0b0c64bc221364e413662ef8216bae8258e8/ai_edge_litert-2.3.0-cp312-cp312-manylinux_2_27_x86_64.whl", hash = "sha256:dc9f56c23e0dcf182b6c35f23fbb102ed048296588882b806d5eff7654c04c88", size = 21781762, upload-time = "2026-10-06T23:36:25.261Z" },
-    { url = "https://files.pythonhosted.org/packages/3e/f6/529d465a222282252226d272325d85bcbcf33e618eb3fc241d18f1a645a5/ai_edge_litert-2.3.0-cp312-cp312-win_amd64.whl", hash = "sha256:b33b039667da6c57815f88d4709c1b31890375fa2cd35f165a3bf9dfd36f23a3", size = 20670680, upload-time = "2026-10-06T23:00:25.792Z" },
+    { url = "https://files.pythonhosted.org/packages/8b/f0/ec5cb55aae6b6065029548e6a1d9cb8cb6d7c01f2eb275573b86a954db66/ai_edge_litert-2.4.0-cp312-cp312-macosx_12_0_arm64.whl", hash = "sha256:34320266cf76c374aa7f2776120cd15a9c4ae8cb810f99d0ef1bb619594c1e14", size = 9894442, upload-time = "2026-11-20T20:13:30.62Z" },
+    { url = "https://files.pythonhosted.org/packages/03/7e/3887c67fa5235373f22fbe6ebf5378a68c3d6547441776b5654e8f8dff21/ai_edge_litert-2.4.0-cp312-cp312-manylinux_2_27_aarch64.whl", hash = "sha256:575ff9fdd7fcdda0fe8b79f26bcc08dca2b98395d41d1b59771f87eda01bc6f0", size = 16436115, upload-time = "2026-11-20T20:08:36.333Z" },
+    { url = "https://files.pythonhosted.org/packages/4b/a9/87d838fbc6f9e4059158b92d3e6e355838af8ca14938d872c6b4d94b352b/ai_edge_litert-2.4.0-cp312-cp312-manylinux_2_27_x86_64.whl", hash = "sha256:1ad7b17c7fd0267db96a58d48ae09c7a39738c181a3f23c414b5cb0555f9ee47", size = 20978447, upload-time = "2026-11-20T20:00:19.928Z" },
+    { url = "https://files.pythonhosted.org/packages/f8/2b/aa32ea0d84b5c1f03013ea8558a45c6759bef80150276e685942eb07f08b/ai_edge_litert-2.4.0-cp312-cp312-win_amd64.whl", hash = "sha256:c96479e4fd791976e68d1985db655e293e6e5492a19e1863ed0c9a2223287acc", size = 18583489, upload-time = "2026-11-20T19:48:13.008Z" },
+    { url = "https://files.pythonhosted.org/packages/b7/a1/acdc92410e0a3b51b9a88e46fc49b28e1e7d87f2211d7f5b436444e40413/ai_edge_litert-2.4.0-cp312-cp312-win_arm64.whl", hash = "sha256:d26b9b68e82a0b18c6003dc6ce0ac39e243c34bf06bdcdc33cf85fd8de6ea8a1", size = 9842479, upload-time = "2026-11-20T19:48:14.985Z" },
 ]
 
 [[package]]
